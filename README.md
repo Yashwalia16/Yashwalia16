@@ -80,7 +80,7 @@ Developing and maintaining the official website of the DITU ACM Student Chapter.
 ### 📫 Let's Connect
 
 - GitHub: [Yashwalia16](https://github.com/Yashwalia16)
-- LinkedIn:[Yash Walia](www.linkedin.com/in/yash-walia-165877303)
+- LinkedIn:[Yash Walia](https://www.linkedin.com/in/yash-walia-165877303/)
 - Email: yashwalia0616@gmail.com
 
 ---
