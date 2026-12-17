@@ -64,7 +64,7 @@ Developing and maintaining the official website of the DITU ACM Student Chapter.
 - Review and integrate code contributions from team members.
 - Handle website deployment and hosting through cPanel.
 
-🔗 [Visit Live Website](https://ditu.acm.org/index.html)
+🔗 [Visit Live Website](http://ditu.acm.org/)
 
 ### 🏆 Leadership & Experience
 
